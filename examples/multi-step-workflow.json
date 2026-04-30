@@ -1,0 +1,129 @@
+{
+  "url": "https://demo.example.com",
+  "prdPath": "./docs/prd.md",
+  "screenshotDir": "./docs/screenshots",
+  "viewport": "desktop",
+  "tasks": [
+    {
+      "name": "首页 Hero 区域",
+      "description": "首页主视觉区域截图",
+      "section": "2.1 首页设计",
+      "steps": [
+        {
+          "action": "wait",
+          "duration": 2000,
+          "description": "等待页面加载"
+        },
+        {
+          "action": "screenshot",
+          "name": "hero-section",
+          "selector": ".hero, #hero, [data-section='hero']",
+          "description": "Hero 区域"
+        }
+      ]
+    },
+    {
+      "name": "登录流程",
+      "description": "用户登录交互流程截图",
+      "section": "3.1 登录功能",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#login-btn, .login-button, [data-action='login']",
+          "description": "点击登录按钮"
+        },
+        {
+          "action": "waitForSelector",
+          "selector": ".login-modal, .login-form, #login-form",
+          "timeout": 5000,
+          "description": "等待登录弹窗出现"
+        },
+        {
+          "action": "screenshot",
+          "name": "login-modal",
+          "selector": ".login-modal, .login-form",
+          "description": "登录弹窗"
+        },
+        {
+          "action": "input",
+          "selector": "#email, input[type='email'], input[name='email']",
+          "value": "demo@example.com",
+          "description": "输入邮箱"
+        },
+        {
+          "action": "input",
+          "selector": "#password, input[type='password']",
+          "value": "demo123",
+          "description": "输入密码"
+        },
+        {
+          "action": "screenshot",
+          "name": "login-filled",
+          "selector": ".login-modal, .login-form",
+          "description": "填写完成的登录表单"
+        }
+      ]
+    },
+    {
+      "name": "导航菜单",
+      "description": "导航菜单展开状态截图",
+      "section": "2.2 导航设计",
+      "steps": [
+        {
+          "action": "hover",
+          "selector": ".nav-dropdown, .dropdown-trigger",
+          "description": "悬停展开下拉菜单"
+        },
+        {
+          "action": "wait",
+          "duration": 500,
+          "description": "等待动画完成"
+        },
+        {
+          "action": "screenshot",
+          "name": "nav-dropdown",
+          "selector": "nav, .navigation, header",
+          "description": "展开的导航菜单"
+        }
+      ]
+    },
+    {
+      "name": "响应式设计 - 移动端",
+      "description": "移动端视图截图",
+      "section": "4.1 响应式设计",
+      "steps": [
+        {
+          "action": "setViewport",
+          "viewport": "mobile",
+          "description": "切换到移动端视口"
+        },
+        {
+          "action": "wait",
+          "duration": 1000,
+          "description": "等待响应式布局调整"
+        },
+        {
+          "action": "screenshot",
+          "name": "mobile-view",
+          "fullPage": false,
+          "description": "移动端首页视图"
+        },
+        {
+          "action": "click",
+          "selector": ".hamburger, .mobile-menu-btn, [data-toggle='menu']",
+          "description": "点击汉堡菜单"
+        },
+        {
+          "action": "wait",
+          "duration": 500,
+          "description": "等待菜单展开"
+        },
+        {
+          "action": "screenshot",
+          "name": "mobile-menu",
+          "description": "移动端菜单展开状态"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://demo.example.com",
+  "steps": [
+    {
+      "action": "wait",
+      "duration": 2000,
+      "description": "等待页面加载完成"
+    },
+    {
+      "action": "screenshot",
+      "name": "homepage",
+      "fullPage": false,
+      "description": "首页截图"
+    }
+  ],
+  "outputDir": "./docs/screenshots"
+}

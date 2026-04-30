@@ -1,0 +1,16 @@
+{
+  "screenshotDir": "./docs/screenshots",
+  "defaultViewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "mobileViewport": {
+    "width": 375,
+    "height": 667
+  },
+  "defaultTimeout": 30000,
+  "imageFormat": "png",
+  "quality": 90,
+  "waitAfterNavigation": 1000,
+  "waitAfterInteraction": 500
+}
